@@ -28,7 +28,6 @@
         font-family: 'UnifrakturMaguntia', 'UnifrakturCook', 'Old English Text MT', 'Engravers Old English BT', 'Blackletter', 'Cloister Black', 'Chomsky', 'Luminari', Georgia, serif;
         font-size: 74px;
         font-weight: 900;
-        letter-spacing: 5px;
       }
 
       .txt-name-aura {
@@ -58,8 +57,52 @@
 
   
   <g filter="url(#liquid-gothic)">
-    <text x="602" y="158" text-anchor="middle" class="txt-name txt-name-aura">MIGUEL MACEDO</text>
-    <text x="600" y="156" text-anchor="middle" class="txt-name">MIGUEL MACEDO</text>
+    
+    <text x="382" y="158" text-anchor="middle" letter-spacing="5" class="txt-name txt-name-aura">MIGUEL</text>
+    <text x="380" y="156" text-anchor="middle" letter-spacing="5" class="txt-name">MIGUEL</text>
+
+    
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" dur="22s" repeatCount="indefinite" calcMode="spline" keyTimes="0; 0.36; 0.39; 0.44; 0.64; 0.67; 0.72; 1" keySplines="0 0 1 1; 0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1; 0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1" values="0,0; 0,0; 34,4; 69,0; 69,0; 34,4; 0,0; 0,0" />
+      <text x="627" y="158" text-anchor="middle" class="txt-name txt-name-aura">M</text>
+      <text x="625" y="156" text-anchor="middle" class="txt-name">M</text>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" dur="22s" repeatCount="indefinite" calcMode="spline" keyTimes="0; 0.36; 0.40; 0.44; 0.64; 0.68; 0.72; 1" keySplines="0 0 1 1; 0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1; 0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1" values="0,0; 0,0; 67,6; 134,0; 134,0; 67,6; 0,0; 0,0" />
+      <text x="706" y="158" text-anchor="middle" class="txt-name txt-name-aura">A</text>
+      <text x="704" y="156" text-anchor="middle" class="txt-name">A</text>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" dur="22s" repeatCount="indefinite" calcMode="spline" keyTimes="0; 0.36; 0.40; 0.44; 0.64; 0.68; 0.72; 1" keySplines="0 0 1 1; 0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1; 0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1" values="0,0; 0,0; -75,-6; -150,0; -150,0; -75,-6; 0,0; 0,0" />
+      <text x="772" y="158" text-anchor="middle" class="txt-name txt-name-aura">C</text>
+      <text x="770" y="156" text-anchor="middle" class="txt-name">C</text>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" dur="22s" repeatCount="indefinite" calcMode="spline" keyTimes="0; 0.36; 0.40; 0.44; 0.64; 0.68; 0.72; 1" keySplines="0 0 1 1; 0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1; 0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1" values="0,0; 0,0; 34,5; 68,0; 68,0; 34,5; 0,0; 0,0" />
+      <text x="836" y="158" text-anchor="middle" class="txt-name txt-name-aura">E</text>
+      <text x="834" y="156" text-anchor="middle" class="txt-name">E</text>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" dur="22s" repeatCount="indefinite" calcMode="spline" keyTimes="0; 0.36; 0.40; 0.44; 0.64; 0.68; 0.72; 1" keySplines="0 0 1 1; 0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1; 0.4 0 0.2 1; 0.4 0 0.2 1; 0 0 1 1" values="0,0; 0,0; -63,-5; -126,0; -126,0; -63,-5; 0,0; 0,0" />
+      <text x="900" y="158" text-anchor="middle" class="txt-name txt-name-aura">D</text>
+      <text x="898" y="156" text-anchor="middle" class="txt-name">D</text>
+    </g>
+
+    
+    <g>
+      <text x="966" y="158" text-anchor="middle" class="txt-name txt-name-aura">O</text>
+      <text x="964" y="156" text-anchor="middle" class="txt-name">O</text>
+    </g>
   </g>
 
   
