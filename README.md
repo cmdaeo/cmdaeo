@@ -9,8 +9,6 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/cmdaeo/cmdaeo/main/assets/divider.svg" width="100%" />
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,postgres,rust,java,py,cpp,git,linux&theme=dark" />
@@ -18,7 +16,3 @@
 </div>
 
 <img src="https://raw.githubusercontent.com/cmdaeo/cmdaeo/main/assets/footer.svg" width="100%" />
-
-<div align="center">
-<sub>The live site at <a href="https://cmdaeo.com/ref/github">cmdaeo.com</a> is built from a private repository to protect a closed-source animation engine it depends on.</sub>
-</div>
