@@ -15,4 +15,4 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/cmdaeo/cmdaeo/main/assets/footer.svg" width="100%" />
+<!-- <img src="https://raw.githubusercontent.com/cmdaeo/cmdaeo/main/assets/footer.svg" width="100%" /> -->
